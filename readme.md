@@ -9,6 +9,21 @@ This project uses the `housing.csv` dataset to predict California median home va
 [*] Download the California Housing Prices dataset by Cam Nugent at:
 https://www.kaggle.com/datasets/camnugent/california-housing-prices
 
+### Interactive Jupyter Lab Experimentation
+To facilitate hands-on experimentation with models, datasets, and feature engineering methods, this project includes an interactive Jupyter notebook: **`main_lab.ipynb`**.
+
+Using the Jupyter Lab / Notebook interface, you can:
+- **Experiment with Data & Preprocessing**: Inspect intermediate data shapes, test alternate missing value imputations, or try new categorical encodings.
+- **Test Feature Engineering Methods**: Create and evaluate new ratio or geographical features on the fly.
+- **Tune & Benchmark Models**: Interactively test different algorithms (e.g. Linear Models, Random Forest, XGBoost) and tune hyperparameters like `max_depth`, `n_estimators`, or `min_samples_split` cell-by-cell.
+
+## Project Structure
+
+- `main.py`: Complete Python script training and evaluating Linear Regression, Decision Tree, Random Forest, and XGBoost models.
+- `main_lab.ipynb`: Interactive Jupyter Lab / Notebook environment for step-by-step experimentation with data, features, and modeling methods.
+- `housing.csv`: California housing dataset.
+- `requirements.txt`: Python package dependencies.
+
 ## Workflow
 
 1. **Load & Split Data**: Reads `housing.csv`, separates features and target (`median_house_value`), and splits into 80% training and 20% testing sets (`random_state=404`) upfront to avoid data leakage.
@@ -36,11 +51,22 @@ pip install -r requirements.txt
 
 ## How to Run
 
-Run the script with:
+### Option 1: Run the Standalone Script
+Run the complete automated pipeline from the terminal:
 
 ```bash
 python main.py
 ```
+
+### Option 2: Interactive Experimentation with Jupyter Lab / Notebook
+Launch Jupyter Lab or Notebook to run and experiment interactively cell-by-cell:
+
+```bash
+jupyter lab
+# or
+jupyter notebook main_lab.ipynb
+```
+*You can also open `main_lab.ipynb` directly in VS Code.*
 
 ## Model Comparison & Results
 
